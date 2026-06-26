@@ -1,0 +1,1 @@
+var e=()=>({objects:[],viewport:{x:0,y:0,zoom:1},settings:{}});export{e as t};
